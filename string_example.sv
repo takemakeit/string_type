@@ -1,4 +1,4 @@
-module string_example;
+ module string_example;
 
   string str1 = "Hello World";
   string str2 = "hello world";
