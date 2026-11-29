@@ -2,7 +2,7 @@
 
   string str1 = "Hello World";
   string str2 = "hello world";
-
+ 
   initial begin
 
     // 1. len() - Returns string length
